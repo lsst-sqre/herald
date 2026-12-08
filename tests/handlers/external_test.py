@@ -12,7 +12,7 @@ import fastavro
 import numpy as np
 import pytest
 from astropy.io import fits
-from httpx import AsyncClient
+from httpx2 import AsyncClient
 
 from herald.config import config
 from herald.exceptions import AlertNotFoundError, SchemaNotFoundError

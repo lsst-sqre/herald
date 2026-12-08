@@ -1,7 +1,7 @@
 """Tests for the herald.handlers.internal module and routes."""
 
 import pytest
-from httpx import AsyncClient
+from httpx2 import AsyncClient
 
 from herald.config import config
 
